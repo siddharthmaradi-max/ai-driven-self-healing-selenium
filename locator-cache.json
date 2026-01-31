@@ -1,0 +1,36 @@
+[ {
+  "pageClass" : "pom.InstitutePage",
+  "brokenLocator" : "By.xpath: //div[@id='targetInstitution_DoesNotexist']",
+  "healedLocators" : [ {
+    "type" : "name",
+    "value" : "Select A Customer"
+  }, {
+    "type" : "cssSelector",
+    "value" : ".institution-tab"
+  }, {
+    "type" : "xpath",
+    "value" : "//span[@class='institution-tab']"
+  }, {
+    "type" : "className",
+    "value" : "institution-tab"
+  } ]
+}, {
+  "pageClass" : "pom.InstitutePage",
+  "brokenLocator" : "By.xpath: //div[text()=\"Register\"]",
+  "healedLocators" : [ {
+    "type" : "name",
+    "value" : "Register"
+  }, {
+    "type" : "cssSelector",
+    "value" : ".btn1[href='#/auth/register']"
+  }, {
+    "type" : "xpath",
+    "value" : "//a[@class='btn1' and @href='#/auth/register']"
+  }, {
+    "type" : "className",
+    "value" : "btn1"
+  }, {
+    "type" : "linkText",
+    "value" : "Register"
+  } ]
+} ]
